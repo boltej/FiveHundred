@@ -972,7 +972,9 @@ function Redeal() {
 }
 
 function SelectUserName() {
-    alert("Selected");
+    const selectedName = $("#selectUser").val();
+    if (selectedName)
+        $("#username1").val(selectedName);
 }
 
 
@@ -1836,7 +1838,7 @@ function StartNewRoom() {
     username = $("#username1").val();
 
     if (username === '')
-        username = $("#selectUser").options[$("#selectUser").selectedIndex].valueval();
+        username = $("#selectUser").val();
     // strip out illegal characters
     username = username.replace(/[<,>,&,=]/gi, '');
     if (username.length === 0) {

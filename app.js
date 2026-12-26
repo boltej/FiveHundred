@@ -113,6 +113,7 @@ let rooms = [];
 
 //app.set('view engine', 'ejs')
 app.use(express.static(__dirname + '/public'));
+app.use('/cardsjs', express.static(path.join(__dirname, 'node_modules', 'cardsJS', 'dist')));
 
 app.get('/', (req, res) => {
     res.sendFile(__dirname + '/index.html');
@@ -2132,5 +2133,4 @@ function LogHand(msg, hand) {
     }
     console.log(msg);
 }
-
 
